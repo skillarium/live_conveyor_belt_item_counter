@@ -1,0 +1,17 @@
+{
+  "num": 17,
+  "title": "Live Conveyor Belt Item Counter",
+  "concept": "Object counting",
+  "summary": "Count items crossing a virtual conveyor line from sample frames or live frames.",
+  "kind": "vision_count",
+  "labels": [
+    "item"
+  ],
+  "demo_map": {
+    "item": "item detected"
+  },
+  "range": [
+    1,
+    9
+  ]
+}
